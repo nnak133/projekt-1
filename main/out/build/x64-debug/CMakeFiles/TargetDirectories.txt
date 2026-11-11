@@ -1,0 +1,5 @@
+C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/ldyma/source/repos/main/out/build/x64-debug/projekt prsi/CMakeFiles/CMakeTarget.dir
+C:/Users/ldyma/source/repos/main/out/build/x64-debug/projekt prsi/CMakeFiles/edit_cache.dir
+C:/Users/ldyma/source/repos/main/out/build/x64-debug/projekt prsi/CMakeFiles/rebuild_cache.dir
