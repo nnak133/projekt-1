@@ -1,57 +1,65 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\projekt\\main\\",
+  "WorkspaceRootPath": "D:\\projekt-1\\main\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\status.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\status.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\ui.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\ui.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\ui.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\ui.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\rules.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\rules.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\rules.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\rules.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\deck.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\deck.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\deck.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\deck.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\card.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\card.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\card.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\projekt prsi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\rules.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\rules.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\ui.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\ui.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\deck.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\deck.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\rules.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\rules.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\status.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\status.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\ui.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\ui.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\deck.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\deck.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\projekt prsi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\projekt prsi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt\\main\\projekt prsi\\projekt prsi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projekt-1\\main\\projekt prsi\\projekt prsi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:projekt prsi\\projekt prsi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
@@ -65,52 +73,146 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "rules.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\rules.h",
+              "RelativeDocumentMoniker": "projekt prsi\\rules.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\rules.h",
+              "RelativeToolTip": "projekt prsi\\rules.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-11T11:54:36.847Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "status.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\status.h",
-              "RelativeDocumentMoniker": "projekt prsi\\status.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\status.h",
-              "RelativeToolTip": "projekt prsi\\status.h",
+              "Title": "card.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\card.h",
+              "RelativeDocumentMoniker": "projekt prsi\\card.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\card.h",
+              "RelativeToolTip": "projekt prsi\\card.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-11T12:32:57.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "projekt prsi\\CMakeLists.txt",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\CMakeLists.txt",
+              "RelativeToolTip": "projekt prsi\\CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-11T12:22:22.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\projekt-1\\main\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "D:\\projekt-1\\main\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-11T12:19:45.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "status.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\status.h",
+              "RelativeDocumentMoniker": "projekt prsi\\status.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\status.h",
+              "RelativeToolTip": "projekt prsi\\status.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-11T11:55:50.206Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "status.cpp",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\status.cpp",
-              "RelativeDocumentMoniker": "projekt prsi\\status.cpp",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\status.cpp",
-              "RelativeToolTip": "projekt prsi\\status.cpp",
+              "DocumentIndex": 6,
+              "Title": "game.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\game.h",
+              "RelativeDocumentMoniker": "projekt prsi\\game.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\game.h",
+              "RelativeToolTip": "projekt prsi\\game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-11T11:54:57.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "game.cpp",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\game.cpp",
+              "RelativeDocumentMoniker": "projekt prsi\\game.cpp",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\game.cpp",
+              "RelativeToolTip": "projekt prsi\\game.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T11:55:43.698Z"
+              "WhenOpened": "2026-11-11T11:54:49.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "rules.cpp",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\rules.cpp",
+              "RelativeDocumentMoniker": "projekt prsi\\rules.cpp",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\rules.cpp",
+              "RelativeToolTip": "projekt prsi\\rules.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-11T11:54:30.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "deck.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\deck.h",
+              "RelativeDocumentMoniker": "projekt prsi\\deck.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\deck.h",
+              "RelativeToolTip": "projekt prsi\\deck.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-11T11:54:11.552Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "ui.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\ui.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\ui.h",
               "RelativeDocumentMoniker": "projekt prsi\\ui.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\ui.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\ui.h",
               "RelativeToolTip": "projekt prsi\\ui.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T11:55:27.133Z"
+              "WhenOpened": "2026-11-11T11:55:27.133Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "ui.cpp",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\ui.cpp",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\ui.cpp",
               "RelativeDocumentMoniker": "projekt prsi\\ui.cpp",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\ui.cpp",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\ui.cpp",
               "RelativeToolTip": "projekt prsi\\ui.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
@@ -118,71 +220,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "game.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\game.h",
-              "RelativeDocumentMoniker": "projekt prsi\\game.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\game.h",
-              "RelativeToolTip": "projekt prsi\\game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T11:54:57.07Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "game.cpp",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\game.cpp",
-              "RelativeDocumentMoniker": "projekt prsi\\game.cpp",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\game.cpp",
-              "RelativeToolTip": "projekt prsi\\game.cpp",
+              "DocumentIndex": 10,
+              "Title": "status.cpp",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\status.cpp",
+              "RelativeDocumentMoniker": "projekt prsi\\status.cpp",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\status.cpp",
+              "RelativeToolTip": "projekt prsi\\status.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T11:54:49.484Z"
+              "WhenOpened": "2026-11-11T11:55:43.698Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "rules.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\rules.h",
-              "RelativeDocumentMoniker": "projekt prsi\\rules.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\rules.h",
-              "RelativeToolTip": "projekt prsi\\rules.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T11:54:36.847Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "rules.cpp",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\rules.cpp",
-              "RelativeDocumentMoniker": "projekt prsi\\rules.cpp",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\rules.cpp",
-              "RelativeToolTip": "projekt prsi\\rules.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T11:54:30.413Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "deck.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\deck.h",
-              "RelativeDocumentMoniker": "projekt prsi\\deck.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\deck.h",
-              "RelativeToolTip": "projekt prsi\\deck.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T11:54:11.552Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "deck.cpp",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\deck.cpp",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\deck.cpp",
               "RelativeDocumentMoniker": "projekt prsi\\deck.cpp",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\deck.cpp",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\deck.cpp",
               "RelativeToolTip": "projekt prsi\\deck.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
@@ -190,23 +244,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "card.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\card.h",
-              "RelativeDocumentMoniker": "projekt prsi\\card.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\card.h",
-              "RelativeToolTip": "projekt prsi\\card.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T11:53:46.343Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "projekt prsi.h",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\projekt prsi.h",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\projekt prsi.h",
               "RelativeDocumentMoniker": "projekt prsi\\projekt prsi.h",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\projekt prsi.h",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\projekt prsi.h",
               "RelativeToolTip": "projekt prsi\\projekt prsi.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
@@ -214,11 +256,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "projekt prsi.cpp",
-              "DocumentMoniker": "D:\\projekt\\main\\projekt prsi\\projekt prsi.cpp",
+              "DocumentMoniker": "D:\\projekt-1\\main\\projekt prsi\\projekt prsi.cpp",
               "RelativeDocumentMoniker": "projekt prsi\\projekt prsi.cpp",
-              "ToolTip": "D:\\projekt\\main\\projekt prsi\\projekt prsi.cpp",
+              "ToolTip": "D:\\projekt-1\\main\\projekt prsi\\projekt prsi.cpp",
               "RelativeToolTip": "projekt prsi\\projekt prsi.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
@@ -226,7 +268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "CMake Overview Pages",
               "DocumentMoniker": "CMake Overview Pages",
               "ToolTip": "CMake Overview Pages",
