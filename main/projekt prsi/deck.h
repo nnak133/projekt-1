@@ -3,9 +3,9 @@
 
 struct Deck
 {
-    std::vector<Card> drawPile;    
+    std::vector<Card> drawPile;
     std::vector<Card> discardPile;
-}
+};
 
 void createDeck(Deck& d);
 void shuffleDeck(Deck& d);

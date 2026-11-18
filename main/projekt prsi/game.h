@@ -11,7 +11,7 @@ struct Game
     Suit activeSuit;     // platná barva (mění ji svršek)
     int  pendingSevens;  // kolik sedmiček je nahromaděno (0 = žádná)
     bool aceActive;      // true = další hráč stojí
-}
+};
 
 void setupGame(Game& g);                    // vytvořit + zamíchat balíček, rozdat 4 karty, otočit 1 kartu
 int  runGame(Game& g);                      // hlavní smyčka hry, vrací index vítěze
