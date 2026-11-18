@@ -1,4 +1,4 @@
-
+#define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <string.h>
 #include "ui.h"
@@ -55,32 +55,51 @@ int readNumber(int min, int max)
 }
 
 
-// Nacteni prezdivky
-void readName(char name[], int size)
+// Nacteni jednoho radku do pole (bez '\n')
+// Kdyz je radek delsi nez pole, zbytek se zahodi
+static void readLine(char text[], int size)
 {
-    printf("Zadej svoji prezdivku: ");
+    int ch;
 
-    if (fgets(name, size, stdin) != NULL)
+    if (fgets(text, size, stdin) == NULL)
     {
-        name[strcspn(name, "\n")] = '\0';
+        text[0] = '\0';
+        return;
     }
+
+    if (strchr(text, '\n') != NULL)
+    {
+        text[strcspn(text, "\n")] = '\0';
+    }
+    else
+    {
+        while ((ch = getchar()) != '\n' && ch != EOF);
+    }
+}
+
+
+// Nacteni prezdivky
+std::string readName(void)
+{
+    char name[30];
+
+    printf("Zadej prezdivku: ");
+    readLine(name, sizeof(name));
 
     // Pokud je jmeno prazdne
     while (name[0] == '\0')
     {
         printf("Prezdivka nesmi byt prazdna.\n");
-        printf("Zadej svoji prezdivku: ");
-
-        if (fgets(name, size, stdin) != NULL)
-        {
-            name[strcspn(name, "\n")] = '\0';
-        }
+        printf("Zadej prezdivku: ");
+        readLine(name, sizeof(name));
     }
+
+    return std::string(name);
 }
 
 
 // Prevedeni karty na text
-void cardToText(Card c, char text[], int size)
+std::string cardToText(Card c)
 {
     const char *suits[] =
     {
@@ -105,23 +124,17 @@ void cardToText(Card c, char text[], int size)
     if (c.suit < srdce || c.suit > kule ||
         c.rank < sedm || c.rank > eso)
     {
-        snprintf(text, size, "Neplatna karta");
-        return;
+        return "Neplatna karta";
     }
 
-    snprintf(text, size, "%s %s",
-             suits[c.suit], ranks[c.rank]);
+    return std::string(suits[c.suit]) + " " + ranks[c.rank];
 }
 
 
 // Vypis vrchni karty a aktivni barvy
 void showTable(Card top, Suit activeSuit)
 {
-    char text[50];
-
-    cardToText(top, text, sizeof(text));
-
-    printf("\nVrchní karta: %s\n", text);
+    printf("\nVrchni karta: %s\n", cardToText(top).c_str());
 
     printf("Aktivni barva: ");
 
@@ -144,38 +157,35 @@ void showTable(Card top, Suit activeSuit)
             break;
 
         default:
-            printf("neznamá\n");
+            printf("neznama\n");
             break;
     }
 }
 
 
 // Vypis karet hrace
-void showHand(const Player *p)
+void showHand(const Player& p)
 {
-    char text[50];
     int i;
 
-    printf("\nKarty hrace %s:\n", p->name);
+    printf("\nKarty hrace %s:\n", p.name.c_str());
 
-    for (i = 0; i < p->cardCount; i++)
+    for (i = 0; i < (int)p.hand.size(); i++)
     {
-        cardToText(p->hand[i], text, sizeof(text));
-
-        printf("%d - %s\n", i + 1, text);
+        printf("%d - %s\n", i + 1, cardToText(p.hand[i]).c_str());
     }
 }
 
 
 // Vyber karty
-int chooseCard(const Player *p)
+int chooseCard(const Player& p)
 {
     int choice;
 
     printf("\nVyber kartu, kterou chces zahrat.\n");
     printf("0 - Dobrat kartu\n");
 
-    choice = readNumber(0, p->cardCount);
+    choice = readNumber(0, (int)p.hand.size());
 
     if (choice == 0)
     {
@@ -186,7 +196,7 @@ int chooseCard(const Player *p)
 }
 
 
-// Vyber nove barvy po svrs ku
+// Vyber nove barvy po svrskovi
 Suit chooseSuit(void)
 {
     int choice;
@@ -204,7 +214,7 @@ Suit chooseSuit(void)
 
 
 // Obrazovka mezi tahy hracu
-void waitScreen(const char name[])
+void waitScreen(const std::string& name)
 {
     int ch;
 
@@ -215,7 +225,7 @@ void waitScreen(const char name[])
     printf("       PRSI - TAH\n");
     printf("==========================\n");
 
-    printf("Na tahu je hrac: %s\n", name);
+    printf("Na tahu je hrac: %s\n", name.c_str());
 
     printf("\nStiskni Enter pro pokracovani...");
 
@@ -225,13 +235,13 @@ void waitScreen(const char name[])
 
 
 // Vypis viteze
-void showWinner(const char name[])
+void showWinner(const std::string& name)
 {
     printf("\n==========================\n");
     printf("       KONEC HRY\n");
     printf("==========================\n");
 
-    printf("Vitezem se stava: %s!\n", name);
+    printf("Vitezem se stava: %s!\n", name.c_str());
 
     printf("==========================\n");
 }

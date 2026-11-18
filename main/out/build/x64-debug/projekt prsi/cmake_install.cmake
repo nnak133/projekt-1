@@ -1,8 +1,8 @@
-# Install script for directory: C:/Users/ldyma/source/repos/main/projekt prsi
+# Install script for directory: D:/projekt-1/main/projekt prsi
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Users/ldyma/source/repos/main/out/install/x64-debug")
+  set(CMAKE_INSTALL_PREFIX "D:/projekt-1/main/out/install/x64-debug")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -35,6 +35,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/ldyma/source/repos/main/out/build/x64-debug/projekt prsi/install_local_manifest.txt"
+  file(WRITE "D:/projekt-1/main/out/build/x64-debug/projekt prsi/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

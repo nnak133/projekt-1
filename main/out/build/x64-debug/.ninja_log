@@ -1,0 +1,9 @@
+# ninja log v7
+21	182	8167059069006135	projekt prsi/CMakeFiles/CMakeTarget.dir/card.cpp.obj	dc03e3cbaae2cdf3
+81	279	8167059069602296	projekt prsi/CMakeFiles/CMakeTarget.dir/stats.cpp.obj	745e6133fdaf33a7
+67	922	8167059069462427	projekt prsi/CMakeFiles/CMakeTarget.dir/ui.cpp.obj	3b23938d570c8b70
+31	930	8167059069101332	projekt prsi/CMakeFiles/CMakeTarget.dir/deck.cpp.obj	f68a1f5855d20306
+54	951	8167059069331615	projekt prsi/CMakeFiles/CMakeTarget.dir/game.cpp.obj	50351d71701df9ab
+39	954	8167059069191371	projekt prsi/CMakeFiles/CMakeTarget.dir/rules.cpp.obj	249787b53425b656
+11	1370	8167059068905973	projekt prsi/CMakeFiles/CMakeTarget.dir/projekt_prsi.cpp.obj	25d26d1e2f99270d
+1371	1804	8167059082510679	projekt prsi/CMakeTarget.exe	87d1772b3f2d55c2

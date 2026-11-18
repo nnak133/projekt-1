@@ -78,7 +78,7 @@ void playTurn(Game& g)
 	}
 	else
 	{
-		if (g.multiplayer)
+		if (g.multiplayer)   
 		{
 			waitScreen(p.name);
 		}

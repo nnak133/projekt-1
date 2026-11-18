@@ -11,7 +11,7 @@ void createDeck(Deck& d)             // vytvori 32 karet: 4 barvy x 8 hodnot
 
 	for (int i = 0; i < 4; i++)          // масть
 	{
-		for  (int j = 1; j < 8; j++)     // значения
+		for  (int j = 0; j < 8; j++)     // значения
 		{
 			Card k;
 			k.suit = (Suit)i;

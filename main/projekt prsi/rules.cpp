@@ -1,4 +1,5 @@
 
+#include <stdlib.h>
 #include "rules.h"
 
 // Kontrola platnosti barvy
@@ -83,4 +84,26 @@ int getDrawCount(int pendingSevens)
         return pendingSevens * 2;
 
     return 1;
+}
+
+
+// Tah pocitace: vybere nahodnou kartu z tech, ktere lze zahrat
+int computerChooseCard(const Player& p, Card top, Suit activeSuit,
+                       int pendingSevens, bool aceActive)
+{
+    std::vector<int> moznosti;
+
+    for (int i = 0; i < (int)p.hand.size(); i++)
+    {
+        if (canPlay(p.hand[i], top, activeSuit, pendingSevens, aceActive))
+        {
+            moznosti.push_back(i);
+        }
+    }
+
+    // Zadna karta nejde zahrat -> liznout
+    if (moznosti.size() == 0)
+        return -1;
+
+    return moznosti[rand() % moznosti.size()];
 }

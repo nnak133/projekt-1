@@ -18,5 +18,4 @@ int  runGame(Game& g);                      // hlavní smyčka hry, vrací index
 void playTurn(Game& g);                     // jeden tah hráče g.current
 void applyEffect(Game& g, Card c);          // efekt zahrané 7, esa nebo svrška
 void nextPlayer(Game& g);                   // posune g.current na dalšího hráče
-int  computerChooseCard(const Game& g, const Player& p);  // index náhodné povolené karty, -1 = líznout
 bool hasWon(const Player& p);               // true, když hráč nemá žádné karty

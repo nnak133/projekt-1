@@ -1,4 +1,7 @@
 #pragma once
+#ifndef RULES_H
+#define RULES_H
+
 #include "card.h"
 #include <stdbool.h>
 
@@ -20,5 +23,9 @@ bool isValidSuit(Suit suit);
 
 // Kontrola platnosti hodnoty
 bool isValidRank(Rank rank);
+
+// Tah pocitace: index nahodne povolene karty, -1 = liznout
+int computerChooseCard(const Player& p, Card top, Suit activeSuit,
+                       int pendingSevens, bool aceActive);
 
 #endif

@@ -52,8 +52,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -88,14 +91,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -147,14 +154,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
       ENV{INCLUDE}:
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\ATLMFC\\include"
@@ -196,7 +207,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.obj"
       
       The C compiler identification is MSVC, found in:
-        C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/4.3.1-msvc1/CompilerIdC/CMakeCCompilerId.exe
+        D:/projekt-1/main/out/build/x64-debug/CMakeFiles/4.3.1-msvc1/CompilerIdC/CMakeCCompilerId.exe
       
   -
     kind: "message-v1"
@@ -208,7 +219,7 @@ events:
     message: |
       Detecting C compiler /showIncludes prefix:
         main.c
-        Note: including file: C:\\Users\\ldyma\\source\\repos\\main\\out\\build\\x64-debug\\CMakeFiles\\ShowIncludes\\foo.h
+        Note: including file: D:\\projekt-1\\main\\out\\build\\x64-debug\\CMakeFiles\\ShowIncludes\\foo.h
         
       Found prefix "Note: including file: "
   -
@@ -257,8 +268,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -293,14 +307,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -347,8 +365,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -427,12 +448,21 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/GitHub CLI/lld-link.com"
+      - "C:/Program Files/GitHub CLI/lld-link.exe"
+      - "C:/Program Files/GitHub CLI/lld-link"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/lld-link.com"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/lld-link"
       - "C:/Users/ldyma/AppData/Local/Python/bin/lld-link.com"
       - "C:/Users/ldyma/AppData/Local/Python/bin/lld-link.exe"
       - "C:/Users/ldyma/AppData/Local/Python/bin/lld-link"
+      - "C:/Program Files/Git/ucrt64/bin/lld-link.com"
+      - "C:/Program Files/Git/ucrt64/bin/lld-link.exe"
+      - "C:/Program Files/Git/ucrt64/bin/lld-link"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/lld-link.com"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/lld-link.exe"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/lld-link"
@@ -475,14 +505,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -527,8 +561,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -563,14 +600,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -615,8 +656,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -675,14 +719,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -727,8 +775,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -763,14 +814,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -815,8 +870,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -851,14 +909,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -910,14 +972,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
       ENV{INCLUDE}:
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\ATLMFC\\include"
@@ -959,7 +1025,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
       
       The CXX compiler identification is MSVC, found in:
-        C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/4.3.1-msvc1/CompilerIdCXX/CMakeCXXCompilerId.exe
+        D:/projekt-1/main/out/build/x64-debug/CMakeFiles/4.3.1-msvc1/CompilerIdCXX/CMakeCXXCompilerId.exe
       
   -
     kind: "message-v1"
@@ -971,7 +1037,7 @@ events:
     message: |
       Detecting CXX compiler /showIncludes prefix:
         main.c
-        Note: including file: C:\\Users\\ldyma\\source\\repos\\main\\out\\build\\x64-debug\\CMakeFiles\\ShowIncludes\\foo.h
+        Note: including file: D:\\projekt-1\\main\\out\\build\\x64-debug\\CMakeFiles\\ShowIncludes\\foo.h
         
       Found prefix "Note: including file: "
   -
@@ -1020,8 +1086,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -1100,12 +1169,21 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/GitHub CLI/lld-link.com"
+      - "C:/Program Files/GitHub CLI/lld-link.exe"
+      - "C:/Program Files/GitHub CLI/lld-link"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/lld-link.com"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/lld-link"
       - "C:/Users/ldyma/AppData/Local/Python/bin/lld-link.com"
       - "C:/Users/ldyma/AppData/Local/Python/bin/lld-link.exe"
       - "C:/Users/ldyma/AppData/Local/Python/bin/lld-link"
+      - "C:/Program Files/Git/ucrt64/bin/lld-link.com"
+      - "C:/Program Files/Git/ucrt64/bin/lld-link.exe"
+      - "C:/Program Files/Git/ucrt64/bin/lld-link"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/lld-link.com"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/lld-link.exe"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/lld-link"
@@ -1148,14 +1226,18 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "find-v1"
     backtrace:
@@ -1203,8 +1285,11 @@ events:
       - "C:/Program Files/Zero Install/"
       - "C:/Program Files/dotnet/"
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/GitHub CLI/"
       - "C:/Users/ldyma/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/ldyma/AppData/Local/Python/bin/"
+      - "C:/Program Files/Git/ucrt64/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/PrivateAssemblies/runtimes/win-x64/native/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
@@ -1219,9 +1304,9 @@ events:
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/"
-      - "C:/Users/ldyma/source/repos/main/out/install/x64-debug/bin/"
-      - "C:/Users/ldyma/source/repos/main/out/install/x64-debug/sbin/"
-      - "C:/Users/ldyma/source/repos/main/out/install/x64-debug/"
+      - "D:/projekt-1/main/out/install/x64-debug/bin/"
+      - "D:/projekt-1/main/out/install/x64-debug/sbin/"
+      - "D:/projekt-1/main/out/install/x64-debug/"
     searched_directories:
       - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/rc.com"
       - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/rc.exe"
@@ -1275,19 +1360,23 @@ events:
         - "C:\\Program Files\\Zero Install"
         - "C:\\Program Files\\dotnet\\"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\GitHub CLI\\"
         - "C:\\Users\\ldyma\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\ldyma\\AppData\\Local\\Python\\bin"
+        - "C:\\Program Files\\Git\\ucrt64\\bin"
+        - "C:\\Program Files\\GitHub CLI"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\PrivateAssemblies\\runtimes\\win-x64\\native"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+      CMAKE_INSTALL_PREFIX: "D:/projekt-1/main/out/install/x64-debug"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
         - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake"
-        - "C:/Users/ldyma/source/repos/main/out/install/x64-debug"
+        - "D:/projekt-1/main/out/install/x64-debug"
   -
     kind: "try_compile-v1"
     backtrace:
@@ -1297,8 +1386,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-kcge6n"
-      binary: "C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-kcge6n"
+      source: "D:/projekt-1/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-n590hl"
+      binary: "D:/projekt-1/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-n590hl"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -1309,11 +1398,11 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-kcge6n'
+        Change Dir: 'D:/projekt-1/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-n590hl'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe" -v cmTC_bbd27
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Ob0 /Od /RTC1 -Zi /showIncludes /FoCMakeFiles\\cmTC_bbd27.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_bbd27.dir\\ /FS -c "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_bbd27.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_bbd27.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_bbd27.exe /implib:cmTC_bbd27.lib /pdb:cmTC_bbd27.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe" -v cmTC_d39c4
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Ob0 /Od /RTC1 -Zi /showIncludes /FoCMakeFiles\\cmTC_d39c4.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_d39c4.dir\\ /FS -c "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_d39c4.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_d39c4.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_d39c4.exe /implib:cmTC_d39c4.lib /pdb:cmTC_d39c4.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
         
       exitCode: 0
   -
@@ -1353,8 +1442,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-a3ao18"
-      binary: "C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-a3ao18"
+      source: "D:/projekt-1/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-gwoyyp"
+      binary: "D:/projekt-1/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-gwoyyp"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Ob0 /Od /RTC1"
@@ -1366,11 +1455,11 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/ldyma/source/repos/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-a3ao18'
+        Change Dir: 'D:/projekt-1/main/out/build/x64-debug/CMakeFiles/CMakeScratch/TryCompile-gwoyyp'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe" -v cmTC_17002
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -D_MBCS  /DWIN32 /D_WINDOWS /W3 /GR /EHsc  /MDd /Ob0 /Od /RTC1 -Zi /showIncludes /FoCMakeFiles\\cmTC_17002.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_17002.dir\\ /FS -c "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_17002.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_17002.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_17002.exe /implib:cmTC_17002.lib /pdb:cmTC_17002.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe" -v cmTC_89a56
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -D_MBCS  /DWIN32 /D_WINDOWS /W3 /GR /EHsc  /MDd /Ob0 /Od /RTC1 -Zi /showIncludes /FoCMakeFiles\\cmTC_89a56.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_89a56.dir\\ /FS -c "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_89a56.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_89a56.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_89a56.exe /implib:cmTC_89a56.lib /pdb:cmTC_89a56.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
         
       exitCode: 0
   -

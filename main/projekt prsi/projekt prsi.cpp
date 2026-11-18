@@ -7,7 +7,7 @@
 #include "projekt prsi.h"
 #include "game.h"
 #include "ui.h"
-#include "status.h"
+#include "stats.h"
 
 using namespace std;
 
@@ -17,12 +17,11 @@ void pripravSingleplayer(Game& g)
 	g.multiplayer = false;
 
 	Player hrac;
-	printf("Zadej svou prezdivku: ");
 	hrac.name = readName();
 	hrac.isComputer = false;
 	g.players.push_back(hrac);
 
-	printf("Pocet souperu (1-4): ");
+	printf("Pocet souperu:\n");
 	int pocet = readNumber(1, 4);
 
 	for (int i = 0; i < pocet; i++)
@@ -39,13 +38,13 @@ void pripravMultiplayer(Game& g)
 {
 	g.multiplayer = true;
 
-	printf("Pocet hracu (2-5): ");
+	printf("Pocet hracu:\n");
 	int pocet = readNumber(2, 5);
 
 	for (int i = 0; i < pocet; i++)
 	{
 		Player hrac;
-		printf("Prezdivka hrace %d: ", i + 1);
+		printf("Hrac %d\n", i + 1);
 		hrac.name = readName();
 		hrac.isComputer = false;
 		g.players.push_back(hrac);
@@ -73,7 +72,7 @@ void odehrajPartii(int volba)
 
 	if (!g.players[vitez].isComputer)
 	{
-		addWin(g.players[vitez].name);
+		addWin(g.players[vitez].name.c_str());
 	}
 }
 

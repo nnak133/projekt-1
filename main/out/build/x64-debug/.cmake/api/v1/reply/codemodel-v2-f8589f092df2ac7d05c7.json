@@ -24,10 +24,10 @@
 					"jsonFile" : "directory-projekt prsi-Debug-e97ceeec4af3cd143899.json",
 					"minimumCMakeVersion" : 
 					{
-						"string" : "3.10"
+						"string" : "3.8"
 					},
 					"parentIndex" : 0,
-					"projectIndex" : 0,
+					"projectIndex" : 1,
 					"source" : "projekt prsi",
 					"targetIndexes" : 
 					[
@@ -39,12 +39,23 @@
 			"projects" : 
 			[
 				{
-					"directoryIndexes" : 
+					"childIndexes" : 
 					[
-						0,
 						1
 					],
-					"name" : "main",
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "main"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "projekt prsi",
+					"parentIndex" : 0,
 					"targetIndexes" : 
 					[
 						0
@@ -56,9 +67,9 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "CMakeTarget::@e244ee7abb028c9c4d3b",
-					"jsonFile" : "target-CMakeTarget-Debug-23f0ccd54c3e890132b2.json",
+					"jsonFile" : "target-CMakeTarget-Debug-ad78d2780eb2d01e8d9a.json",
 					"name" : "CMakeTarget",
-					"projectIndex" : 0
+					"projectIndex" : 1
 				}
 			]
 		}
@@ -66,8 +77,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/Users/ldyma/source/repos/main/out/build/x64-debug",
-		"source" : "C:/Users/ldyma/source/repos/main"
+		"build" : "D:/projekt-1/main/out/build/x64-debug",
+		"source" : "D:/projekt-1/main"
 	},
 	"version" : 
 	{
