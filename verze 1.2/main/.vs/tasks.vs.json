@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "úloha – projekt prsi",
+      "appliesTo": "projekt prsi/",
+      "type": "launch"
+    }
+  ]
+}

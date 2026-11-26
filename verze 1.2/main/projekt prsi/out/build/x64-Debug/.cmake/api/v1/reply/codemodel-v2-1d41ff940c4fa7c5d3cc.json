@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "projekt prsi",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "CMakeTarget::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CMakeTarget-Debug-83621c69fedaebe04999.json",
+					"name" : "CMakeTarget",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/pavel/Documents/Po\u010d\u00edta\u010de a programov\u00e1n\u00ed 1/projekt pr\u0161\u00ed/projekt jazyk C/projetk funk\u010dn\u00ed/projekt-1/main/projekt prsi/out/build/x64-Debug",
+		"source" : "C:/Users/pavel/Documents/Po\u010d\u00edta\u010de a programov\u00e1n\u00ed 1/projekt pr\u0161\u00ed/projekt jazyk C/projetk funk\u010dn\u00ed/projekt-1/main/projekt prsi"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
