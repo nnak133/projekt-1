@@ -1,5 +1,0 @@
-D:/projekt-1/main/out/build/x64-debug/CMakeFiles/edit_cache.dir
-D:/projekt-1/main/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
-D:/projekt-1/main/out/build/x64-debug/projekt prsi/CMakeFiles/CMakeTarget.dir
-D:/projekt-1/main/out/build/x64-debug/projekt prsi/CMakeFiles/edit_cache.dir
-D:/projekt-1/main/out/build/x64-debug/projekt prsi/CMakeFiles/rebuild_cache.dir
